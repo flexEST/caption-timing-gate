@@ -1,0 +1,11 @@
+1
+00:00:00,500 --> 00:00:02,500
+Open the project settings.
+
+2
+00:00:02,300 --> 00:00:02,800
+Before exporting, check that the subtitle language matches the audio.
+
+3
+00:00:04,500 --> 00:00:07,600
+Select Export to create the caption file.
